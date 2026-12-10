@@ -1,87 +1,88 @@
 {
-"version": 1,
+  "version": "2026.1",
+  "default_profile": "russia_center",
   "region_map": {
-    "Забайкальский край": "zabaikalye",
-    "Омская область": "omsk",
-    "Новосибирская область": "novosibirsk",
-    "Иркутская область": "irkutsk",
-    "Красноярский край": "krasnoyarsk",
-    "Республика Бурятия": "buryatia",
-    "Алтайский край": "altai",
-    "Республика Алтай": "altai",
-    "Кемеровская область": "kemerovo",
-    "Томская область": "tomsk",
-    "Республика Хакасия": "krasnoyarsk",
-    "Республика Тыва": "krasnoyarsk",
-    "Тюменская область": "ural_siberia",
-    "Курганская область": "ural_siberia",
-    "Свердловская область": "ural_siberia",
-    "Челябинская область": "ural_siberia",
-    "Пермский край": "ural_siberia",
-    "Республика Башкортостан": "ural_siberia",
-    "Удмуртская Республика": "ural_siberia",
-    "Амурская область": "far_east",
-    "Еврейская автономная область": "far_east",
-    "Хабаровский край": "far_east",
-    "Приморский край": "far_east",
-    "Сахалинская область": "far_east",
-    "Астраханская область": "russia_south",
-    "Волгоградская область": "russia_south",
-    "Краснодарский край": "russia_south",
-    "Ростовская область": "russia_south",
-    "Республика Адыгея": "russia_south",
-    "Республика Калмыкия": "russia_south",
-    "Республика Крым": "russia_south",
-    "Ставропольский край": "russia_south",
-    "Республика Дагестан": "russia_south",
-    "Республика Ингушетия": "russia_south",
-    "Кабардино-Балкарская Республика": "russia_south",
-    "Карачаево-Черкесская Республика": "russia_south",
-    "Республика Северная Осетия — Алания": "russia_south",
-    "Чеченская Республика": "russia_south",
+    "Алтайский край": "siberia_far_east",
+    "Амурская область": "siberia_far_east",
     "Архангельская область": "russia_north",
-    "Ненецкий автономный округ": "russia_north",
-    "Мурманская область": "russia_north",
-    "Республика Коми": "russia_north",
-    "Республика Карелия": "russia_north",
-    "Республика Саха (Якутия)": "russia_north",
-    "Камчатский край": "russia_north",
-    "Магаданская область": "russia_north",
-    "Чукотский автономный округ": "russia_north",
-    "Ханты-Мансийский АО — Югра": "russia_north",
-    "Ямало-Ненецкий АО": "russia_north",
-    "Белгородская область": "russia_volga",
-    "Воронежская область": "russia_volga",
-    "Курская область": "russia_volga",
-    "Липецкая область": "russia_volga",
-    "Орловская область": "russia_volga",
-    "Тамбовская область": "russia_volga",
-    "Нижегородская область": "russia_volga",
-    "Кировская область": "russia_volga",
-    "Республика Марий Эл": "russia_volga",
-    "Республика Мордовия": "russia_volga",
-    "Чувашская Республика": "russia_volga",
-    "Республика Татарстан": "russia_volga",
-    "Самарская область": "russia_volga",
-    "Саратовская область": "russia_volga",
-    "Ульяновская область": "russia_volga",
-    "Пензенская область": "russia_volga",
-    "Оренбургская область": "russia_volga",
+    "Астраханская область": "russia_south",
+    "Белгородская область": "russia_south",
     "Брянская область": "russia_center",
     "Владимирская область": "russia_center",
-    "Вологодская область": "russia_center",
+    "Волгоградская область": "russia_south",
+    "Вологодская область": "russia_north",
+    "Воронежская область": "russia_south",
+    "Еврейская автономная область": "siberia_far_east",
+    "Забайкальский край": "zabaykalsky",
     "Ивановская область": "russia_center",
-    "Калининградская область": "russia_center",
+    "Иркутская область": "siberia_far_east",
+    "Кабардино-Балкарская Республика": "russia_south",
+    "Калининградская область": "russia_south",
     "Калужская область": "russia_center",
+    "Камчатский край": "russia_north",
+    "Карачаево-Черкесская Республика": "russia_south",
+    "Кемеровская область": "siberia_far_east",
+    "Кировская область": "russia_north",
     "Костромская область": "russia_center",
+    "Краснодарский край": "russia_south",
+    "Красноярский край": "siberia_far_east",
+    "Курганская область": "siberia_far_east",
+    "Курская область": "russia_south",
     "Ленинградская область": "russia_center",
+    "Липецкая область": "russia_south",
+    "Магаданская область": "russia_north",
     "Московская область": "russia_center",
+    "Мурманская область": "russia_north",
+    "Ненецкий автономный округ": "russia_north",
+    "Нижегородская область": "russia_center",
     "Новгородская область": "russia_center",
+    "Новосибирская область": "siberia_far_east",
+    "Омская область": "siberia_far_east",
+    "Оренбургская область": "russia_south",
+    "Орловская область": "russia_center",
+    "Пензенская область": "russia_center",
+    "Пермский край": "russia_north",
+    "Приморский край": "siberia_far_east",
     "Псковская область": "russia_center",
+    "Республика Адыгея": "russia_south",
+    "Республика Алтай": "siberia_far_east",
+    "Республика Башкортостан": "russia_center",
+    "Республика Бурятия": "siberia_far_east",
+    "Республика Дагестан": "russia_south",
+    "Республика Ингушетия": "russia_south",
+    "Республика Калмыкия": "russia_south",
+    "Республика Карелия": "russia_north",
+    "Республика Коми": "russia_north",
+    "Республика Крым": "russia_south",
+    "Республика Марий Эл": "russia_center",
+    "Республика Мордовия": "russia_center",
+    "Республика Саха (Якутия)": "russia_north",
+    "Республика Северная Осетия — Алания": "russia_south",
+    "Республика Татарстан": "russia_center",
+    "Республика Тыва": "siberia_far_east",
+    "Республика Хакасия": "siberia_far_east",
+    "Ростовская область": "russia_south",
     "Рязанская область": "russia_center",
+    "Самарская область": "russia_center",
+    "Саратовская область": "russia_south",
+    "Сахалинская область": "siberia_far_east",
+    "Свердловская область": "siberia_far_east",
     "Смоленская область": "russia_center",
+    "Ставропольский край": "russia_south",
+    "Тамбовская область": "russia_center",
     "Тверская область": "russia_center",
+    "Томская область": "siberia_far_east",
     "Тульская область": "russia_center",
+    "Тюменская область": "siberia_far_east",
+    "Удмуртская Республика": "russia_center",
+    "Ульяновская область": "russia_center",
+    "Хабаровский край": "siberia_far_east",
+    "Ханты-Мансийский АО — Югра": "russia_north",
+    "Челябинская область": "siberia_far_east",
+    "Чеченская Республика": "russia_south",
+    "Чувашская Республика": "russia_center",
+    "Чукотский автономный округ": "russia_north",
+    "Ямало-Ненецкий АО": "russia_north",
     "Ярославская область": "russia_center",
     "Беларусь: Брестская область": "belarus",
     "Беларусь: Витебская область": "belarus",
@@ -90,587 +91,423 @@
     "Беларусь: Минская область": "belarus",
     "Беларусь: Могилёвская область": "belarus"
   },
-  "default_profile": "russia_center",
   "profiles": {
-    "zabaikalye": [
+    "zabaykalsky": [
       {
-        "title": "Весенняя охота (южные и северные зоны)",
-        "speciesHint": "Селезни уток, гуси, вальдшнеп, глухарь и тетерев на току",
-        "start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 4 },
+        "title": "Весенняя охота на боровую дичь",
+        "speciesHint": "Самцы глухаря и тетерева (юг — с 1-й сб апреля, центр — со 2-й, север — с посл.)",
+        "start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 2 },
         "durationDays": 10,
         "isSpringAdjustable": true
       },
       {
-        "title": "Водоплавающая и болотно-луговая дичь",
-        "speciesHint": "Утки, гуси, лысуха, вальдшнеп, бекас",
-        "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 4 },
-        "end": { "type": "fixed", "month": 11, "day": 30 }
-      },
-      {
-        "title": "Боровая дичь",
-        "speciesHint": "Глухарь, тетерев, рябчик, белая куропатка",
-        "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 4 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
-      },
-      {
-        "title": "Пушные звери",
-        "speciesHint": "Заяц-беляк, лисица, соболь, белка, колонок, горностай",
-        "start": { "type": "fixed", "month": 10, "day": 15 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
-      },
-      {
-        "title": "Копытные (изюбрь, косуля сибирская, лось)",
-        "speciesHint": "Все половозрастные группы по разрешениям",
-        "start": { "type": "fixed", "month": 10, "day": 1 },
-        "end": { "type": "fixed", "month": 1, "day": 10 }
-      },
-      {
-        "title": "Кабан (все половозрастные группы)",
-        "speciesHint": "С учётом регионального сдвига открытия в Забайкальском крае",
-        "start": { "type": "fixed", "month": 8, "day": 1 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
-      }
-    ],
-    "omsk": [
-      {
-        "title": "Весенняя охота (юг с 16.04 / север с 25.04)",
-        "speciesHint": "Селезни уток, гуси, вальдшнеп, тетерев на току (10 дней по зонам)",
-        "start": { "type": "fixed", "month": 4, "day": 16 },
-        "durationDays": 10,
-        "isSpringAdjustable": true
-      },
-      {
-        "title": "Водоплавающая, болотно-луговая и полевая дичь",
-        "speciesHint": "Утки, гуси, лысуха, кулики, перепел",
-        "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-        "end": { "type": "fixed", "month": 11, "day": 30 }
-      },
-      {
-        "title": "Боровая дичь",
-        "speciesHint": "Глухарь, тетерев, рябчик, белая куропатка",
-        "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
-      },
-      {
-        "title": "Заяц (беляк, русак)",
-        "speciesHint": "С последней субботы октября по 31 января",
-        "start": { "type": "nthWeek", "month": 10, "weekday": 6, "weekNumber": -1 },
-        "end": { "type": "fixed", "month": 1, "day": 31 }
-      },
-      {
-        "title": "Пушные звери (лисица, куница, бобр, белка)",
-        "speciesHint": "По разрешениям на добычу пушных животных",
-        "start": { "type": "fixed", "month": 10, "day": 15 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
-      },
-      {
-        "title": "Копытные (лось, косуля сибирская, благородный олень)",
-        "speciesHint": "Все половозрастные группы по разрешениям",
-        "start": { "type": "fixed", "month": 11, "day": 1 },
-        "end": { "type": "fixed", "month": 12, "day": 31 }
-      },
-      {
-        "title": "Кабан (все половозрастные группы)",
-        "speciesHint": "Охота из засады, с подхода, загоном",
-        "start": { "type": "fixed", "month": 6, "day": 1 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
-      }
-    ],
-    "novosibirsk": [
-      {
-        "title": "Весенняя охота (пернатая дичь)",
-        "speciesHint": "Селезни, гуси, тетерев (с подсадной уткой с 16.04 по 05.05)",
+        "title": "Весенняя охота (селезни и гуси)",
+        "speciesHint": "Из укрытия с чучелами/манком (юг — со 2-й сб апреля, центр — с 3-й, север — 1-я сб мая)",
         "start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 3 },
         "durationDays": 10,
         "isSpringAdjustable": true
       },
       {
-        "title": "Водоплавающая, болотно-луговая и полевая дичь",
-        "speciesHint": "Утки, гуси, лысуха, перепел",
+        "title": "Весенняя охота с живой подсадной уткой",
+        "speciesHint": "Только селезни уток из укрытия с живой подсадной уткой",
+        "start": { "type": "fixed", "month": 4, "day": 15 },
+        "end": { "type": "fixed", "month": 5, "day": 15 },
+        "isSpringAdjustable": false
+      },
+      {
+        "title": "Охота с подружейными собаками (пернатая)",
+        "speciesHint": "Болотно-луговая, полевая и боровая дичь с легавыми, спаниелями и ретриверами",
+        "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 2 },
+        "end": { "type": "fixed", "month": 12, "day": 31 },
+        "isSpringAdjustable": false
+      },
+      {
+        "title": "Летне-осенняя охота на водоплавающую",
+        "speciesHint": "Утки, гуси, лысуха, болотно-луговая дичь",
         "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-        "end": { "type": "fixed", "month": 11, "day": 30 }
+        "end": { "type": "fixed", "month": 12, "day": 31 },
+        "isSpringAdjustable": false
       },
       {
-        "title": "Боровая дичь (тетерев, рябчик, куропатка)",
-        "speciesHint": "С последней субботы августа по 31 января",
+        "title": "Осенне-зимняя охота на боровую дичь",
+        "speciesHint": "Глухарь, тетерев, рябчик, белая и тундряная куропатки",
         "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-        "end": { "type": "fixed", "month": 1, "day": 31 }
+        "end": { "type": "fixed", "month": 2, "day": 29 },
+        "isSpringAdjustable": false
       },
       {
-        "title": "Пушные звери (заяц, лисица, корсак, бобр)",
-        "speciesHint": "Открытие пушного сезона с 25 октября",
-        "start": { "type": "fixed", "month": 10, "day": 25 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
-      },
-      {
-        "title": "Копытные (лось, косуля сибирская)",
-        "speciesHint": "Все половозрастные группы по разрешениям",
-        "start": { "type": "fixed", "month": 10, "day": 1 },
-        "end": { "type": "fixed", "month": 1, "day": 10 }
-      },
-      {
-        "title": "Кабан (все половозрастные группы)",
-        "speciesHint": "С 1 августа по 28 февраля",
+        "title": "Охота на кабана",
+        "speciesHint": "Все половозрастные группы (загоном, с вышки, с подхода)",
         "start": { "type": "fixed", "month": 8, "day": 1 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
-      }
-    ],
-    "irkutsk": [
-      {
-        "title": "Весенняя охота (юг с посл. пт апреля / центр 1-я пт мая)",
-        "speciesHint": "Селезни, гуси, вальдшнеп, глухарь, тетерев",
-        "start": { "type": "nthWeek", "month": 4, "weekday": 5, "weekNumber": -1 },
-        "durationDays": 10,
-        "isSpringAdjustable": true
+        "end": { "type": "fixed", "month": 2, "day": 29 },
+        "isSpringAdjustable": false
       },
       {
-        "title": "Водоплавающая, болотно-луговая и полевая дичь",
-        "speciesHint": "Открытие в последнюю пятницу августа",
-        "start": { "type": "nthWeek", "month": 8, "weekday": 5, "weekNumber": -1 },
-        "end": { "type": "fixed", "month": 11, "day": 30 }
+        "title": "Копытные на реву / с подхода (самцы)",
+        "speciesHint": "Взрослые самцы изюбря (с 1 сен) и сибирской косули (с 25 авг) во время гона",
+        "start": { "type": "fixed", "month": 9, "day": 1 },
+        "end": { "type": "fixed", "month": 9, "day": 30 },
+        "isSpringAdjustable": false
       },
       {
-        "title": "Боровая дичь",
-        "speciesHint": "Глухарь, тетерев, рябчик, белая и тундряная куропатка",
-        "start": { "type": "nthWeek", "month": 8, "weekday": 5, "weekNumber": -1 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
+        "title": "Копытные (все половозрастные группы)",
+        "speciesHint": "Лось, изюбрь, косуля сибирская, кабарга, дикий северный олень",
+        "start": { "type": "fixed", "month": 10, "day": 1 },
+        "end": { "type": "fixed", "month": 1, "day": 10 },
+        "isSpringAdjustable": false
       },
       {
-        "title": "Заяц (беляк, русак) и лисица",
-        "speciesHint": "С 15 сентября по 28 февраля",
+        "title": "Заяц, лисица, корсак, волк",
+        "speciesHint": "Заяц-беляк, заяц-русак, лисица, волк (волк — по 31 марта)",
         "start": { "type": "fixed", "month": 9, "day": 15 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
+        "end": { "type": "fixed", "month": 2, "day": 29 },
+        "isSpringAdjustable": false
       },
       {
-        "title": "Пушные (соболь, белка, рысь, росомаха, норка)",
-        "speciesHint": "Открытие пушного промысла с 15 октября",
+        "title": "Пушные звери (соболь, белка, рысь, росомаха)",
+        "speciesHint": "Соболь, белка, колонок, горностай, норка, рысь, росомаха",
         "start": { "type": "fixed", "month": 10, "day": 15 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
+        "end": { "type": "fixed", "month": 2, "day": 29 },
+        "isSpringAdjustable": false
       },
       {
-        "title": "Копытные (лось, косуля сибирская, северный олень)",
-        "speciesHint": "Все половозрастные группы (изюбрь 1.10–10.10)",
-        "start": { "type": "fixed", "month": 10, "day": 1 },
-        "end": { "type": "fixed", "month": 1, "day": 10 }
-      },
-      {
-        "title": "Кабан (все половозрастные группы)",
-        "speciesHint": "С 1 августа по 28 февраля",
+        "title": "Бурый медведь (весна / осень)",
+        "speciesHint": "Осень: 1 авг — 31 дек; весна: ориентировочно с 1 апр по 30 мая",
         "start": { "type": "fixed", "month": 8, "day": 1 },
-        "end": { "type": "fixed", "month": 2, "day": 28 }
+        "end": { "type": "fixed", "month": 12, "day": 31 },
+        "isSpringAdjustable": false
       }
     ],
-    "krasnoyarsk": [
+    "siberia_far_east": [
       {
-        "title": "Весенняя охота (по широтным зонам края)",
-        "speciesHint": "Гуси, селезни уток, глухарь, тетерев, вальдшнеп (10 дней)",
-        "start": { "type": "nthWeek", "month": 5, "weekday": 6, "weekNumber": 1 },
+        "title": "Весенняя охота (водоплавающая и боровая)",
+        "speciesHint": "Селезни уток, гуси, самцы глухаря и тетерева, вальдшнеп (10 дней по зонам)",
+        "start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 4 },
         "durationDays": 10,
         "isSpringAdjustable": true
       },
       {
-        "title": "Водоплавающая и болотно-луговая дичь",
-        "speciesHint": "Утки, гуси, кулики (в южных и центральных районах)",
-        "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-        "end": { "type": "fixed", "month": 12, "day": 31 }
+        "title": "Весенняя охота с подсадной уткой",
+        "speciesHint": "Селезни уток из укрытия с живой подсадной уткой (не менее 30 дней)",
+        "start": { "type": "fixed", "month": 4, "day": 15 },
+        "end": { "type": "fixed", "month": 5, "day": 20 },
+        "isSpringAdjustable": false
       },
       {
-        "title": "Боровая дичь",
-        "speciesHint": "Глухарь, тетерев, рябчик, белая и тундряная куропатка",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+        "title": "Охота с подружейными собаками",
+        "speciesHint": "Болотно-луговая, степная, полевая и боровая дичь (с легавыми и спаниелями)",
+        "start": { "type": "fixed", "month": 8, "day": 5 },
+        "end": { "type": "fixed", "month": 12, "day": 31 },
+        "isSpringAdjustable": false
+      },
+      {
+        "title": "Летне-осенняя охота на водоплавающую",
+        "speciesHint": "Утки, гуси, лысуха, болотно-луговая дичь",
+        "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
+        "end": { "type": "fixed", "month": 11, "day": 30 },
+        "isSpringAdjustable": false
+      },
+      {
+        "title": "Осенне-зимняя охота на боровую дичь",
+        "speciesHint": "Глухарь, тетерев, рябчик, куропатка белая",
+        "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
+        "end": { "type": "fixed", "month": 2, "day": 29 },
+        "isSpringAdjustable": false
+      },
+      {
+        "title": "Охота на кабана",
+        "speciesHint": "Все половозрастные группы (в ряде регионов с 1 июня)",
+        "start": { "type": "fixed", "month": 8, "day": 1 },
+        "end": { "type": "fixed", "month": 2, "day": 29 },
+        "isSpringAdjustable": false
+      },
+      {
+        "title": "Копытные на реву / стону (самцы)",
+        "speciesHint": "Взрослые самцы лося, благородного оленя (марала/изюбря) и косули во время гона",
+"start": { "type": "fixed", "month": 9, "day": 1 },
+"end": { "type": "fixed", "month": 9, "day": 30 },
+"isSpringAdjustable": false
 },
 {
-"title": "Пушные звери (заяц, лисица, соболь, белка)",
-"speciesHint": "По разрешениям на добычу пушных животных",
-"start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Копытные (лось, марал, косуля сибирская)",
-"speciesHint": "Все половозрастные группы по разрешениям",
+"title": "Копытные (все половозрастные группы)",
+"speciesHint": "Лось, благородный олень, косуля сибирская, кабарга",
 "start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
+"end": { "type": "fixed", "month": 1, "day": 10 },
+"isSpringAdjustable": false
 },
 {
-"title": "Кабан (все половозрастные группы)",
-"speciesHint": "В августе и январе-феврале — только с вышек/лабазов",
-"start": { "type": "fixed", "month": 8, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-}
-],
-"buryatia": [
-{
-"title": "Весенняя охота (южные и северные районы)",
-"speciesHint": "Селезни, гуси, вальдшнеп, глухарь, тетерев (с подсадной 10.04–20.05)",
-"start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 4 },
-"durationDays": 10,
-"isSpringAdjustable": true
-},
-{
-"title": "Водоплавающая, болотно-луговая и полевая дичь",
-"speciesHint": "Утки, гуси, кулики",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-"end": { "type": "fixed", "month": 11, "day": 30 }
-},
-{
-"title": "Боровая дичь",
-"speciesHint": "Глухарь, тетерев, рябчик, белая куропатка",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Пушные звери (заяц-беляк, лисица, соболь, белка)",
-"speciesHint": "По разрешениям на пушных животных",
+"title": "Заяц, лисица, енотовидная собака, волк",
+"speciesHint": "Заяц-беляк, заяц-русак, лисица, волк (волк — по 31 марта)",
 "start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
 },
 {
-"title": "Копытные (изюбрь, косуля сибирская, лось)",
-"speciesHint": "Все половозрастные группы по разрешениям",
-"start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
-},
-{
-"title": "Кабан (все половозрастные группы)",
-"speciesHint": "С 1 августа по 28 февраля",
-"start": { "type": "fixed", "month": 8, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-}
-],
-"altai": [
-{
-"title": "Весенняя охота (пернатая дичь)",
-"speciesHint": "Селезни уток, гуси (с подсадной уткой с 1.04 по 10.05)",
-"start": { "type": "fixed", "month": 4, "day": 7 },
-"durationDays": 10,
-"isSpringAdjustable": true
-},
-{
-"title": "Водоплавающая, болотно-луговая и полевая дичь",
-"speciesHint": "Утки, гуси, лысуха, перепел, голубь",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-"end": { "type": "fixed", "month": 11, "day": 20 }
-},
-{
-"title": "Боровая дичь (тетерев, рябчик, куропатка)",
-"speciesHint": "С последней субботы августа по 31 января",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": -1 },
-"end": { "type": "fixed", "month": 1, "day": 31 }
-},
-{
-"title": "Пушные звери (заяц, лисица, корсак, бобр)",
-"speciesHint": "С 1 ноября по 31 января (бобр и норка до 28.02)",
-"start": { "type": "fixed", "month": 11, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 31 }
-},
-{
-"title": "Копытные (лось, марал, косуля сибирская)",
-"speciesHint": "Все половозрастные группы по разрешениям",
-"start": { "type": "fixed", "month": 11, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
-},
-{
-"title": "Кабан (все половозрастные группы)",
-"speciesHint": "С 1 августа по 28 февраля",
-"start": { "type": "fixed", "month": 8, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-}
-],
-"kemerovo": [
-{
-"title": "Весенняя охота (пернатая дичь)",
-"speciesHint": "Селезни уток, вальдшнеп, глухарь и тетерев на току (10 дней)",
-"start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 3 },
-"durationDays": 10,
-"isSpringAdjustable": true
-},
-{
-"title": "Водоплавающая и боровая дичь",
-"speciesHint": "Утки, гуси, глухарь, тетерев, рябчик",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
-"end": { "type": "fixed", "month": 12, "day": 31 }
-},
-{
-"title": "Пушные звери (заяц, лисица, соболь, белка, бобр)",
-"speciesHint": "С 15 сентября (пушнина промысловая с 15 октября) по 28 февраля",
-"start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Копытные (лось, марал, косуля сибирская)",
-"speciesHint": "Все половозрастные группы по разрешениям",
-"start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
-},
-{
-"title": "Кабан (все половозрастные группы)",
-"speciesHint": "С 1 августа по 28 февраля",
-"start": { "type": "fixed", "month": 8, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-}
-],
-"tomsk": [
-{
-"title": "Весенняя охота (по зонам области)",
-"speciesHint": "Селезни уток, гуси, глухарь и тетерев на току, вальдшнеп",
-"start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 4 },
-"durationDays": 10,
-"isSpringAdjustable": true
-},
-{
-"title": "Водоплавающая и боровая дичь",
-"speciesHint": "Утки, гуси, глухарь, тетерев, рябчик, белая куропатка",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 4 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Пушные звери (заяц-беляк, лисица, соболь, белка)",
-"speciesHint": "По разрешениям на добычу пушных животных",
-"start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Копытные (лось, дикий северный олень)",
-"speciesHint": "Все половозрастные группы по разрешениям",
-"start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
-}
-],
-"ural_siberia": [
-{
-"title": "Весенняя охота (Урал и Западная Сибирь)",
-"speciesHint": "Селезни уток, гуси, вальдшнеп, глухарь и тетерев на току",
-"start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 4 },
-"durationDays": 10,
-"isSpringAdjustable": true
-},
-{
-"title": "Водоплавающая и болотно-луговая дичь",
-"speciesHint": "Утки, гуси, лысуха, вальдшнеп, кулики",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
-"end": { "type": "fixed", "month": 11, "day": 30 }
-},
-{
-"title": "Боровая дичь",
-"speciesHint": "Глухарь, тетерев, рябчик, куропатка",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Пушные звери (заяц, лисица, куница, бобр)",
-"speciesHint": "По разрешениям на добычу пушных животных",
-"start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Копытные (лось, косуля сибирская)",
-"speciesHint": "Все половозрастные группы по разрешениям",
-"start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
-},
-{
-"title": "Кабан (все половозрастные группы)",
-"speciesHint": "Охота из засады, с подхода, загоном",
-"start": { "type": "fixed", "month": 6, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-}
-],
-"far_east": [
-{
-"title": "Весенняя охота (Дальний Восток)",
-"speciesHint": "Гуси, селезни уток, вальдшнеп (по южным и северным зонам)",
-"start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 3 },
-"durationDays": 10,
-"isSpringAdjustable": true
-},
-{
-"title": "Водоплавающая и боровая дичь",
-"speciesHint": "Утки, гуси, фазан, рябчик, тетерев",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 4 },
-"end": { "type": "fixed", "month": 11, "day": 30 }
-},
-{
-"title": "Пушные звери (заяц, лисица, соболь, норка, колонок)",
-"speciesHint": "С 15 октября по 28 февраля",
+"title": "Пушные звери (соболь, куница, белка, бобр)",
+"speciesHint": "Соболь, куница, белка, норка, бобр, ондатра, рысь",
 "start": { "type": "fixed", "month": 10, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
 },
 {
-"title": "Копытные (изюбрь, косуля, лось)",
-"speciesHint": "Все половозрастные группы по разрешениям",
-"start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
-},
-{
-"title": "Кабан (все половозрастные группы)",
-"speciesHint": "С 1 августа по 28 февраля",
+"title": "Бурый медведь",
+"speciesHint": "Осенний сезон (весенний — ориентировочно с 1 апр по 31 мая)",
 "start": { "type": "fixed", "month": 8, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+"end": { "type": "fixed", "month": 12, "day": 31 },
+"isSpringAdjustable": false
 }
 ],
 "russia_center": [
 {
-"title": "Весенняя охота (Центр и Северо-Запад)",
-"speciesHint": "Вальдшнеп на тяге, селезни с подсадной (30 дн.), гуси, токующие самцы",
+"title": "Весенняя охота (водоплавающая и боровая)",
+"speciesHint": "Селезни уток, гуси, вальдшнеп на тяге, глухарь и тетерев на току (10 дней)",
 "start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 3 },
 "durationDays": 10,
 "isSpringAdjustable": true
 },
 {
-"title": "Водоплавающая, болотно-луговая и полевая дичь",
-"speciesHint": "Утки, гуси, вальдшнеп, бекас, дупель, перепел",
+"title": "Весенняя охота с подсадной уткой",
+"speciesHint": "Селезни уток из укрытия с живой подсадной уткой",
+"start": { "type": "fixed", "month": 4, "day": 1 },
+"end": { "type": "fixed", "month": 5, "day": 10 },
+"isSpringAdjustable": false
+},
+{
+"title": "Охота с подружейными собаками",
+"speciesHint": "Болотно-луговая дичь с 25 июля; боровая, степная и полевая — с 5 августа",
+"start": { "type": "fixed", "month": 7, "day": 25 },
+"end": { "type": "fixed", "month": 12, "day": 31 },
+"isSpringAdjustable": false
+},
+{
+"title": "Летне-осенняя охота на водоплавающую",
+"speciesHint": "Утки, гуси, лысуха, болотно-луговая и полевая дичь",
 "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 2 },
-"end": { "type": "fixed", "month": 11, "day": 30 }
+"end": { "type": "fixed", "month": 11, "day": 30 },
+"isSpringAdjustable": false
 },
 {
-"title": "Боровая дичь (рябчик, тетерев, глухарь)",
-"speciesHint": "С 3-й субботы августа по 28 февраля",
+"title": "Осенне-зимняя охота на боровую дичь",
+"speciesHint": "Вальдшнеп, рябчик, тетерев, глухарь",
 "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+"end": { "type": "fixed", "month": 12, "day": 31 },
+"isSpringAdjustable": false
 },
 {
-"title": "Пушные звери (заяц, лисица, куница, бобр)",
-"speciesHint": "По разрешениям на добычу пушных животных",
-"start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Копытные (лось, косуля европейская, олень)",
-"speciesHint": "Все половозрастные группы по разрешениям",
-"start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
-},
-{
-"title": "Кабан (все половозрастные группы)",
-"speciesHint": "Охота из засады, с подхода, загоном",
+"title": "Охота на кабана",
+"speciesHint": "Все половозрастные группы (с вышки, с подхода, загоном)",
 "start": { "type": "fixed", "month": 6, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-}
-],
-"russia_volga": [
-{
-"title": "Весенняя охота (Поволжье и Черноземье)",
-"speciesHint": "Селезни уток (с подсадной до 30 дн.), гуси, вальдшнеп",
-"start": { "type": "nthWeek", "month": 4, "weekday": 6, "weekNumber": 2 },
-"durationDays": 10,
-"isSpringAdjustable": true
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
 },
 {
-"title": "Водоплавающая, болотно-луговая и полевая дичь",
-"speciesHint": "Утки, гуси, лысуха, перепел, куропатка серая",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
-"end": { "type": "fixed", "month": 11, "day": 30 }
+"title": "Лось и благородный олень на реву",
+"speciesHint": "Взрослые самцы во время гона (косуля европейская — с 20 мая / 15 июля)",
+"start": { "type": "fixed", "month": 9, "day": 1 },
+"end": { "type": "fixed", "month": 9, "day": 30 },
+"isSpringAdjustable": false
 },
 {
-"title": "Пушные звери (заяц-русак, беляк, лисица, куница, бобр)",
-"speciesHint": "По разрешениям на добычу пушных животных",
-"start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
-},
-{
-"title": "Копытные (лось, косуля, олень)",
-"speciesHint": "Все половозрастные группы по разрешениям",
+"title": "Копытные (загонная и с подхода)",
+"speciesHint": "Лось, благородный и пятнистый олень, косуля (все половозрастные группы)",
 "start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
+"end": { "type": "fixed", "month": 1, "day": 10 },
+"isSpringAdjustable": false
 },
 {
-"title": "Кабан (все половозрастные группы)",
-"speciesHint": "Охота из засады, с подхода, загоном",
-"start": { "type": "fixed", "month": 6, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+"title": "Заяц, лисица, енотовидная собака, волк",
+"speciesHint": "Заяц-беляк, заяц-русак, лисица, енотовидная собака, волк (волк — по 31 марта)",
+"start": { "type": "fixed", "month": 9, "day": 15 },
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
+},
+{
+"title": "Пушные звери (куница, бобр, белка, норка)",
+"speciesHint": "Куница лесная и каменная, бобр (с 1 окт), белка, норка, ондатра, хорь",
+"start": { "type": "fixed", "month": 10, "day": 15 },
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
 }
 ],
 "russia_south": [
 {
-"title": "Весенняя охота (водоплавающая)",
-"speciesHint": "Селезни уток, гуси (с подсадной или чучелами из укрытия)",
-"start": { "type": "nthWeek", "month": 3, "weekday": 6, "weekNumber": 3 },
+"title": "Весенняя охота (водоплавающая и боровая)",
+"speciesHint": "Селезни уток, гуси, вальдшнеп (в ряде приграничных и южных регионов действуют местные запреты)",
+"start": { "type": "nthWeek", "month": 3, "weekday": 6, "weekNumber": 4 },
 "durationDays": 10,
 "isSpringAdjustable": true
 },
 {
-"title": "Водоплавающая и полевая дичь",
-"speciesHint": "Утки, гуси, перепел, голубь, фазан",
+"title": "Весенняя охота с подсадной уткой",
+"speciesHint": "Селезни уток из укрытия с живой подсадной уткой",
+"start": { "type": "fixed", "month": 3, "day": 20 },
+"end": { "type": "fixed", "month": 4, "day": 25 },
+"isSpringAdjustable": false
+},
+{
+"title": "Охота с подружейными собаками",
+"speciesHint": "Болотно-луговая дичь с 25 июля; степная, полевая (перепел, голубь) — с 5 августа",
+"start": { "type": "fixed", "month": 7, "day": 25 },
+"end": { "type": "fixed", "month": 12, "day": 31 },
+"isSpringAdjustable": false
+},
+{
+"title": "Летне-осенняя охота на пернатую дичь",
+"speciesHint": "Водоплавающая, болотно-луговая, степная и полевая дичь (фазан — с октября)",
 "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
-"end": { "type": "fixed", "month": 12, "day": 31 }
+"end": { "type": "fixed", "month": 12, "day": 31 },
+"isSpringAdjustable": false
 },
 {
-"title": "Пушные звери",
-"speciesHint": "Заяц-русак, лисица, енотовидная собака, шакал",
-"start": { "type": "fixed", "month": 11, "day": 1 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+"title": "Охота на кабана",
+"speciesHint": "Все половозрастные группы",
+"start": { "type": "fixed", "month": 6, "day": 1 },
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
 },
 {
-"title": "Копытные и кабан",
-"speciesHint": "Косуля, олень, кабан (по разрешениям)",
+"title": "Копытные (олень, косуля, лань)",
+"speciesHint": "Взрослые самцы на реву — с 1 сен; все половозрастные группы — с 1 окт по 10 янв",
 "start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
+"end": { "type": "fixed", "month": 1, "day": 10 },
+"isSpringAdjustable": false
+},
+{
+"title": "Заяц-русак, лисица, шакал, волк",
+"speciesHint": "Лисица, шакал, волк — с 15 сен (волк/шакал по 31 мар); заяц-русак — обычно с ноя по янв",
+"start": { "type": "fixed", "month": 9, "day": 15 },
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
+},
+{
+"title": "Пушные звери (куница, норка, ондатра)",
+"speciesHint": "Куница каменная и лесная, норка американская, ондатра, хорь степной",
+"start": { "type": "fixed", "month": 11, "day": 1 },
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
 }
 ],
 "russia_north": [
 {
-"title": "Весенняя охота (северные зоны)",
-"speciesHint": "Гуси, селезни уток, глухарь и тетерев на току",
-"start": { "type": "nthWeek", "month": 5, "weekday": 6, "weekNumber": 2 },
+"title": "Весенняя охота (водоплавающая и боровая)",
+"speciesHint": "Гуси, селезни уток, глухарь и тетерев на току, вальдшнеп (10 дней по зонам)",
+"start": { "type": "nthWeek", "month": 5, "weekday": 6, "weekNumber": 1 },
 "durationDays": 10,
 "isSpringAdjustable": true
 },
 {
-"title": "Водоплавающая и боровая дичь",
-"speciesHint": "Утки, гуси, глухарь, тетерев, рябчик, белая куропатка",
-"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 4 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+"title": "Весенняя охота с подсадной уткой",
+"speciesHint": "Селезни уток из укрытия с живой подсадной уткой",
+"start": { "type": "fixed", "month": 4, "day": 25 },
+"end": { "type": "fixed", "month": 5, "day": 25 },
+"isSpringAdjustable": false
 },
 {
-"title": "Пушные звери",
-"speciesHint": "Заяц-беляк, лисица, песец, куница, росомаха",
-"start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 2, "day": 28 }
+"title": "Летне-осенняя охота на водоплавающую",
+"speciesHint": "Утки, гуси, кулики, болотно-луговая дичь",
+"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
+"end": { "type": "fixed", "month": 11, "day": 30 },
+"isSpringAdjustable": false
 },
 {
-"title": "Лось и дикий северный олень",
-"speciesHint": "Все половозрастные группы по разрешениям",
+"title": "Осенне-зимняя охота на боровую дичь",
+"speciesHint": "Глухарь, тетерев, рябчик, белая и тундряная куропатки",
+"start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 3 },
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
+},
+{
+"title": "Копытные (лось, дикий северный олень)",
+"speciesHint": "Самцы лося на стону — с 1 сен; все половозрастные группы — с 15 сен по 10 янв (ДСО — по 31 янв)",
 "start": { "type": "fixed", "month": 9, "day": 15 },
-"end": { "type": "fixed", "month": 1, "day": 10 }
+"end": { "type": "fixed", "month": 1, "day": 10 },
+"isSpringAdjustable": false
+},
+{
+"title": "Заяц-беляк, лисица, песец, волк",
+"speciesHint": "Заяц-беляк, лисица, песец (с 1 окт), волк (по 31 марта)",
+"start": { "type": "fixed", "month": 9, "day": 15 },
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
+},
+{
+"title": "Пушные звери (куница, соболь, белка, росомаха)",
+"speciesHint": "Куница лесная, соболь, белка, горностай, росомаха, норка, бобр",
+"start": { "type": "fixed", "month": 10, "day": 15 },
+"end": { "type": "fixed", "month": 2, "day": 29 },
+"isSpringAdjustable": false
+},
+{
+"title": "Бурый медведь",
+"speciesHint": "Осенний сезон (весной — ориентировочно с 15 апр по 10 июня)",
+"start": { "type": "fixed", "month": 8, "day": 1 },
+"end": { "type": "fixed", "month": 12, "day": 31 },
+"isSpringAdjustable": false
 }
 ],
 "belarus": [
 {
-"title": "Весенняя охота на гусей и селезней уток",
-"speciesHint": "Гусь белолобый, гуменник, серый; селезни кряквы и чирков",
+"title": "Весенняя охота на гуся и селезня (РБ)",
+"speciesHint": "Со 2-й субботы марта по 2-е воскресенье мая (до 28 дней по решению охотпользователя)",
 "start": { "type": "nthWeek", "month": 3, "weekday": 6, "weekNumber": 2 },
-"end": { "type": "nthWeek", "month": 5, "weekday": 7, "weekNumber": 2 }
+"end": { "type": "nthWeek", "month": 5, "weekday": 7, "weekNumber": 2 },
+"isSpringAdjustable": true
 },
 {
-"title": "Весенняя охота на вальдшнепа (на тяге)",
-"speciesHint": "Самцы вальдшнепа в вечернее время (с 18:00 до 22:00)",
+"title": "Весенняя охота на самцов вальдшнепа (РБ)",
+"speciesHint": "На вечерней тяге с 3-й субботы марта по 2-е воскресенье мая",
 "start": { "type": "nthWeek", "month": 3, "weekday": 6, "weekNumber": 3 },
-"end": { "type": "nthWeek", "month": 5, "weekday": 7, "weekNumber": 2 }
+"end": { "type": "nthWeek", "month": 5, "weekday": 7, "weekNumber": 2 },
+"isSpringAdjustable": false
 },
 {
-"title": "Летне-осенняя на водоплавающую и болотную дичь",
-"speciesHint": "Утки, кулики, пастушковые, перепел, вяхирь",
+"title": "Охота на самцов косули (РБ)",
+"speciesHint": "Взрослые самцы и селекционные животные (с подхода и из засады)",
+"start": { "type": "fixed", "month": 5, "day": 15 },
+"end": { "type": "fixed", "month": 9, "day": 30 },
+"isSpringAdjustable": false
+},
+{
+"title": "Летне-осенняя охота на дичь (РБ)",
+"speciesHint": "Утки, вальдшнеп, перепел — со 2-й сб авг; рябчик и куропатка — с 1-й сб сен; гуси — с 3-й сб сен",
 "start": { "type": "nthWeek", "month": 8, "weekday": 6, "weekNumber": 2 },
-"end": { "type": "nthWeek", "month": 12, "weekday": 7, "weekNumber": 2 }
+"end": { "type": "nthWeek", "month": 12, "weekday": 7, "weekNumber": 2 },
+"isSpringAdjustable": false
 },
 {
-"title": "Боровая дичь (рябчик, куропатка серая)",
-"speciesHint": "Охота с подхода, с охотничьими собаками",
-"start": { "type": "nthWeek", "month": 9, "weekday": 6, "weekNumber": 1 },
-"end": { "type": "nthWeek", "month": 12, "weekday": 7, "weekNumber": 2 }
+"title": "Лось, олень благородный и пятнистый (РБ)",
+"speciesHint": "С 20 авг по 30 сен — самцы на стону/реву; с 1 окт по 31 янв — все половозрастные группы",
+"start": { "type": "fixed", "month": 8, "day": 20 },
+"end": { "type": "fixed", "month": 1, "day": 31 },
+"isSpringAdjustable": false
 },
 {
-"title": "Заяц (беляк и русак), лисица",
-"speciesHint": "Охота ружейным и безружейным способом",
-"start": { "type": "nthWeek", "month": 10, "weekday": 6, "weekNumber": 1 },
-"end": { "type": "nthWeek", "month": 1, "weekday": 7, "weekNumber": -1 }
-},
-{
-"title": "Загонная охота на копытных (лось, олень, косуля)",
-"speciesHint": "Все половозрастные группы по разовым разрешениям",
+"title": "Косуля европейская (все группы, РБ)",
+"speciesHint": "Животные любого пола и возраста (загоном, с собаками, из засады, с подхода)",
 "start": { "type": "fixed", "month": 10, "day": 1 },
-"end": { "type": "fixed", "month": 12, "day": 31 }
+"end": { "type": "fixed", "month": 12, "day": 31 },
+"isSpringAdjustable": false
+},
+{
+"title": "Охота на зайца-беляка и русака (РБ)",
+"speciesHint": "С 1-й сб окт — с гончими с дипломом; с 1-й сб ноя по посл. вс янв — все способы",
+"start": { "type": "nthWeek", "month": 11, "weekday": 6, "weekNumber": 1 },
+"end": { "type": "nthWeek", "month": 1, "weekday": 7, "weekNumber": -1 },
+"isSpringAdjustable": false
+},
+{
+"title": "Пушные звери: куница, белка, норка, ондатра (РБ)",
+"speciesHint": "Куница лесная и каменная, белка, норка американская, хорь лесной, ондатра",
+"start": { "type": "nthWeek", "month": 11, "weekday": 6, "weekNumber": 1 },
+"end": { "type": "nthWeek", "month": 1, "weekday": 7, "weekNumber": -1 },
+"isSpringAdjustable": false
+},
+{
+"title": "Бобр и выдра (РБ)",
+"speciesHint": "Ружейный и безружейный способы охоты",
+"start": { "type": "fixed", "month": 9, "day": 1 },
+"end": { "type": "fixed", "month": 3, "day": 31 },
+"isSpringAdjustable": false
 }
 ]
 }
